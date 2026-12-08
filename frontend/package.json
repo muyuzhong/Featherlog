@@ -13,7 +13,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "motion": "^14.14.0",
+    "motion": "^15.0.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0"
   },
